@@ -1,0 +1,6 @@
+cfg.php
+cfg_mail.php
+cfg_auth.php
+admin/cfg_admin.php
+/vendor/*
+!/vendor/jquery-4.0.0.min.js
